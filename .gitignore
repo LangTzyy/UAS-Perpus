@@ -1,0 +1,29 @@
+# ===== Django / Python =====
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.env
+venv/
+.env.*
+*.log
+media/
+
+# Django static
+staticfiles/
+
+# ===== Node / Frontend =====
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===== OS / IDE =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
